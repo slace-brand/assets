@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>SLACE - Links</title>
+<script>
+// Short links for SLACE Media Asset Briefs.
+// Usage: https://slace-brand.github.io/assets/go/?<key>
+// To change a target, edit the URL next to its key. Do not rename keys that are already used in PDFs.
+var F = "https://www.figma.com/proto/EV5IYmf0MQsQogOGcieYKS/Media-Assets-Library?scaling=min-zoom&content-scaling=fixed";
+function fig(node, page) {
+  var n = node.replace(":", "-");
+  return F + "&node-id=" + n + "&starting-point-node-id=" + encodeURIComponent(node) + "&page-id=" + encodeURIComponent(page || "1:2");
+}
+var LINKS = {
+  // Cashback brief (V04)
+  "cb-profile":          fig("2:882"),
+  "cb-bg-mobile":        fig("4:1151"),
+  "cb-bg-mobile-guide":  "https://www.dropbox.com/scl/fi/hmpn6sxyu674fodlw3jm8/Consent_Background_Mobile_Guide.png?rlkey=nek2f1giva4bxslqdl0xnkuqq&raw=1",
+  "cb-bg-desktop":       fig("189:5148"),
+  "cb-bg-desktop-guide": "https://www.dropbox.com/scl/fi/2jptih6fd35rckap2zl8w/Consent_Background_Desktop_Guide.png?rlkey=c4njwc66sk3v2k0xulpa6kcin&raw=1",
+  "cb-page":             fig("758:284"),
+  "cb-product":          fig("4:1076"),
+  "cb-cta":              fig("758:358"),
+  "cb-offer":            fig("758:377"),
+  "cb-logo":             fig("2:527"),
+  "cb-favicon":          fig("2:570"),
+  "cb-welcome":          fig("755:1643"),
+  "cb-welcome-wide":     fig("755:1675"),
+  "cb-receipt":          fig("755:1702"),
+  "cb-received":         fig("755:1712"),
+  "cb-card-status":      fig("6:2219"),
+  "cb-card-status-wa":   fig("143:2493"),
+  "cb-card-invite":      fig("6:2214"),
+  "cb-card-invite-wa":   fig("143:176"),
+  "cb-card-upload":      fig("788:1778"),
+  "cb-card-upload-wa":   fig("789:1735", "97:13132")
+};
+var key = decodeURIComponent(location.search.replace(/^\?/, "").split("&")[0]);
+if (LINKS[key]) { location.replace(LINKS[key]); }
+</script>
+<style>body{font-family:Inter,Arial,sans-serif;max-width:640px;margin:48px auto;padding:0 16px;color:#222}a{color:#00a3d9}li{margin:4px 0}</style>
+</head>
+<body>
+<h1>SLACE</h1>
+<p id="msg">Redirecting&hellip;</p>
+<ul id="list"></ul>
+<script>
+if (!LINKS[key]) {
+  document.getElementById("msg").textContent = key ? "Link not found. Available links:" : "Available links:";
+  var ul = document.getElementById("list");
+  Object.keys(LINKS).forEach(function (k) {
+    var li = document.createElement("li"), a = document.createElement("a");
+    a.href = "?" + k; a.textContent = k; li.appendChild(a); ul.appendChild(li);
+  });
+}
+</script>
+</body>
+</html>
