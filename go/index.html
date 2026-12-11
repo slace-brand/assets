@@ -37,7 +37,11 @@ var LINKS = {
   "cb-card-invite":      fig("6:2214"),
   "cb-card-invite-wa":   fig("143:176"),
   "cb-card-upload":      fig("788:1778"),
-  "cb-card-upload-wa":   fig("789:1735", "97:13132")
+  "cb-card-upload-wa":   fig("789:1735", "97:13132"),
+  // Sweepstakes brief (V04)
+  "sw-welcome":          fig("913:2732"),
+  "sw-welcome-wide":     fig("913:2761"),
+  "sw-entry-confirmed":  fig("933:321")
 };
 var key = decodeURIComponent(location.search.replace(/^\?/, "").split("&")[0]);
 if (LINKS[key]) { location.replace(LINKS[key]); }
