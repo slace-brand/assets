@@ -44,7 +44,15 @@ var LINKS = {
   "sw-entry-confirmed":  fig("933:321"),
   "sw-offer":            fig("946:1011"),
   "sw-page":             fig("935:2910"),
-  "sw-winner":           fig("956:1089")
+  "sw-winner":           fig("956:1089"),
+  // V06 additions
+  "sw-rejected":         fig("1045:522"),
+  "car-status":          fig("1041:401"),
+  "car-status-wa":       fig("1041:458"),
+  "car-invite":          fig("1041:420"),
+  "car-invite-wa":       fig("1041:497"),
+  "car-upload":          fig("1041:439"),
+  "car-upload-wa":       fig("1041:536")
 };
 var key = decodeURIComponent(location.search.replace(/^\?/, "").split("&")[0]);
 if (LINKS[key]) { location.replace(LINKS[key]); }
