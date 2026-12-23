@@ -68,7 +68,11 @@ var LINKS = {
   "v6-received":         fig("1045:509"),
   "v6-confirmed":        fig("1045:516"),
   "v6-rejected":         fig("1045:522"),
-  "v6-winner":           fig("1045:550")
+  "v6-winner":           fig("1045:550"),
+  // Cashback brief (V06)
+  "cb6-welcome":         fig("1093:429"),
+  "cb6-offer":           fig("1093:444"),
+  "cb6-approved":        fig("1093:451")
 };
 var key = decodeURIComponent(location.search.replace(/^\?/, "").split("&")[0]);
 if (LINKS[key]) { location.replace(LINKS[key]); }
