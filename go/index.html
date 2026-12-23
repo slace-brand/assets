@@ -72,7 +72,9 @@ var LINKS = {
   // Cashback brief (V06)
   "cb6-welcome":         fig("1093:429"),
   "cb6-offer":           fig("1093:444"),
-  "cb6-approved":        fig("1093:451")
+  "cb6-approved":        fig("1093:451"),
+  // Receipt Example (both briefs)
+  "v6-receipt-example":  fig("1095:1558")
 };
 var key = decodeURIComponent(location.search.replace(/^\?/, "").split("&")[0]);
 if (LINKS[key]) { location.replace(LINKS[key]); }
