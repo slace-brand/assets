@@ -53,7 +53,22 @@ var LINKS = {
   "car-invite-wa":       fig("1041:497"),
   "car-upload":          fig("1041:439"),
   "car-upload-wa":       fig("1041:536"),
-  "car-preview":         fig("1084:428")
+  "car-preview":         fig("1084:428"),
+  // Sweepstakes brief (V06)
+  "v6-profile":          fig("1045:415"),
+  "v6-bg-mobile":        fig("1045:556"),
+  "v6-bg-desktop":       fig("1045:567"),
+  "v6-page":             fig("1045:603"),
+  "v6-product":          fig("1045:437"),
+  "v6-cta":              fig("1045:429"),
+  "v6-offer":            fig("1045:463"),
+  "v6-logo":             fig("1045:423"),
+  "v6-favicon":          fig("1045:456"),
+  "v6-welcome":          fig("1045:469"),
+  "v6-received":         fig("1045:509"),
+  "v6-confirmed":        fig("1045:516"),
+  "v6-rejected":         fig("1045:522"),
+  "v6-winner":           fig("1045:550")
 };
 var key = decodeURIComponent(location.search.replace(/^\?/, "").split("&")[0]);
 if (LINKS[key]) { location.replace(LINKS[key]); }
